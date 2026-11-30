@@ -12,5 +12,10 @@ public class HiController {
         return "Welcome to Spring Boot!" +"\n"+ "Hello";
     }
 
+    @GetMapping("/bye")
+    public String sayBye(){
+        return "Bye bye";
+    }
+
 
 }
